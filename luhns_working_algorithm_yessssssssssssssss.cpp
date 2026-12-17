@@ -34,7 +34,7 @@ int main (){
   
 
 string card ;
-cout << "what the fuck is your card number "<< endl;
+cout << "what is your card number "<< endl;
 cin >> card ;
 odd (card );
 secondsquare( card );
@@ -45,13 +45,13 @@ secondsquare( card );
  reasult =  odd(card ) + secondsquare( card ); 
  
  if (reasult % 10 == 0  ){
-    cout << "HA HA BHAI SAI HAI BAHOIT BOHOT MUBARAK HOU I LOVE YOU SURAJ DUIKH GVAYA MAZA AGAYA "<< endl;
+    cout << "IT IS A LUHNS ALGO WORKING STRING  "<< endl;
 
  }
  else {
-    cout << "tu bhii chutttii kar bai maafr kar dey mujhe "<<endl; 
+    cout << "NOPE  "<<endl; 
  }
 
 
-    cout << "what the fuck is this what the fuck is this "<< endl;
+   
 }
